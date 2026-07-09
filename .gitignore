@@ -1,9 +1,10 @@
+# NCS/Zephyr build directory
 build/
-*.o
-*.elf
-*.hex
-*.bin
-*.map
+
+# Python caching and virtual environments
 __pycache__/
 *.pyc
+
+# Generated test artifacts (audio and plots)
 *.wav
+*.png
